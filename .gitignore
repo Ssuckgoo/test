@@ -1,0 +1,11 @@
+# 컴파일 결과물
+bin/
+*.class
+
+# 11장 예제가 실행 중에 만드는 파일
+src/ch11/basicio/*.back
+src/ch11/basicio/test.buff
+src/ch11/basicio/newfile.txt
+
+# 11장 연습문제가 만드는 파일
+memo.txt
